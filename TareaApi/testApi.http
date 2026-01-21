@@ -1,0 +1,21 @@
+## Obtener todos los items
+GET http://localhost:8000/items
+
+## Agregar items
+POST http://localhost:8000/items/1
+Content-Type: application/json
+
+{
+  "name": "Item 1",
+  "description": "Descripción del Item 1",
+  "price": 10.5,
+  "tax": 0.5
+}
+
+###
+
+POST http://localhost:8000/HTTP/1.1
+
+###
+
+DELETE http://localhost:8000/items/1 HTTP/1.1

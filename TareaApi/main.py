@@ -10,8 +10,10 @@ class Item(BaseModel):
     price: float = Field(examples=[35.4])
     tax: float | None = Field(default=None, examples=[3.2])
 
+@app.get("/items/")
+def mostrar_items():
 
 @app.put("/items/{item_id}")
 async def update_item(item_id: int, item: Item):
-    results = {"item_id": item_id, "item": item}
-    return results
+    lista_items.append{"item_id": item_id, "item": item}
+    return item
